@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <EditText android:id="@+id/etFileName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/pdf_file_name"/>
+    <Spinner android:id="@+id/spPageSize" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+    <Spinner android:id="@+id/spQuality" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+    <Button android:id="@+id/btnCreatePdfNow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/scanner_create_pdf" android:layout_marginTop="12dp"/>
+    <ProgressBar android:id="@+id/progressExport" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnOpenPdf" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pdf_open" android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/btnSharePdf" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pdf_share" android:layout_marginTop="8dp"/>
+    <Button android:id="@+id/btnDone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/pdf_done" android:layout_marginTop="8dp"/>
+</LinearLayout>
