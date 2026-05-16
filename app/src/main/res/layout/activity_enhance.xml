@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/ivEnhancedPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter" />
+
+        <ProgressBar
+            android:id="@+id/progressEnhance"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnFilterOriginal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_original"/>
+            <Button android:id="@+id/btnFilterEnhancedColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_enhanced_color"/>
+            <Button android:id="@+id/btnFilterSharpText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_sharp_text"/>
+            <Button android:id="@+id/btnFilterBlackWhite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_black_white"/>
+            <Button android:id="@+id/btnFilterGrayscale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_grayscale"/>
+            <Button android:id="@+id/btnFilterLightenShadows" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_lighten_shadows"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/btnBack" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_back"/>
+        <Button android:id="@+id/btnRotate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_rotate"/>
+        <Button android:id="@+id/btnSavePage" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_save_page"/>
+    </LinearLayout>
+
+</LinearLayout>

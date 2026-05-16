@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/ivReviewImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter" />
+
+        <com.pdftools.app.activities.Scanner.DocumentCornerView
+            android:id="@+id/cornerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:weightSum="5">
+
+        <Button android:id="@+id/btnAutoDetect" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_auto_detect"/>
+        <Button android:id="@+id/btnRotate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_rotate"/>
+        <Button android:id="@+id/btnReset" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_reset"/>
+        <Button android:id="@+id/btnApply" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_apply"/>
+        <Button android:id="@+id/btnCancel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/scanner_cancel"/>
+    </LinearLayout>
+
+</LinearLayout>

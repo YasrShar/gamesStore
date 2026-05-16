@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.pdftools.app">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.pdftools.app.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity android:name=".activities.Scanner.ScannerHomeActivity" />
+        <activity android:name=".activities.Scanner.CameraScannerActivity" />
+        <activity android:name=".activities.Scanner.ReviewCropActivity" />
+        <activity android:name=".activities.Scanner.EnhanceActivity" />
+        <activity android:name=".activities.Scanner.PageManagerActivity" />
+        <activity android:name=".activities.Scanner.PdfExportActivity" />
+            <activity android:name=".activities.Scanner.OcrScannerActivity" />
+            <activity android:name=".activities.Scanner.OcrResultActivity" />
+            <activity android:name=".activities.Scanner.SearchInOcrActivity" />
+    </application>
+
+</manifest>
